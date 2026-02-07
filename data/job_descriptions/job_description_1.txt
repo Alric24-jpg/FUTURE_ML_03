@@ -1,0 +1,17 @@
+Job Title: Python Developer
+
+We are looking for a Python Developer to join our engineering team.
+
+Responsibilities:
+- Write effective, scalable code
+- Develop back-end components to improve responsiveness and overall performance
+- Integrate user-facing elements into applications
+- Test and debug programs
+- Improve functionality of existing systems
+
+Requirements:
+- Proven experience as a Python Developer
+- Experience with Python frameworks (e.g. Django, Flask)
+- Familiarity with front-end technologies (e.g. JavaScript, HTML5)
+- Knowledge of object-relational mapping (ORM)
+- BSc in Computer Science, Engineering or relevant field
